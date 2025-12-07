@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check-in - SATS</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <h2 class="logo">SATS</h2>
+        <ul>
+            <li><a href="index.html">🏠 Home</a></li>
+            <li><a href="registration.html">📝 Registration</a></li>
+            <li class="active"><a href="checkin.html">✔️ Check-in</a></li>
+            <li><a href="history.html">📊 Attendance History</a></li>
+            <li><a href="calendar.html">📅 Calendar</a></li>
+            <li><a href="contact.html">☎️ Contact Us</a></li>
+        </ul>
+    </div>
+
+    <div class="page">
+        <h1 class="page-title">Check-In Attendance</h1>
+
+        <div class="card form-card">
+           <form id="checkinForm">
+    <label>Class Code</label>
+    <input id="classCode" type="text" placeholder="Enter class code" required>
+
+    <label>Security Question (Optional)</label>
+    <input id="security" type="text" placeholder="What is today's lecture topic?">
+
+    <button type="submit" class="btn">Check In</button>
+       </form>
+        </div>
+
+    </div>
+<script src="js/checkin.js"></script>
+
+</body>
+</html>

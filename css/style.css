@@ -1,0 +1,234 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: #f4f6fa;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 230px;
+    height: 100vh;
+    background: #0d47a1;
+    position: fixed;
+    left: 0;
+    top: 0;
+    padding-top: 20px;
+    color: white;
+}
+
+.logo {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+.sidebar a {
+    display: block;
+    padding: 15px 20px;
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.sidebar a:hover {
+    background: #1565c0;
+}
+
+/* Main Area */
+.main {
+    margin-left: 230px;
+}
+
+/* Top Bar */
+.topbar {
+    background: white;
+    padding: 20px;
+    box-shadow: 0 1px 5px rgba(0,0,0,0.1);
+}
+
+.topbar h1 {
+    margin: 0;
+    font-size: 26px;
+}
+
+/* Content */
+.content {
+    padding: 40px;
+}
+
+.title {
+    font-size: 32px;
+    color: #0d47a1;
+    font-weight: bold;
+}
+
+.subtitle {
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+/* Boxes */
+.info-box {
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 6px;
+    box-shadow: 0 0 6px rgba(0,0,0,0.1);
+}
+
+.info-box h3 {
+    color: #0d47a1;
+    margin-top: 0;
+}
+.main-btn {
+    display: inline-block;
+    background: #0d47a1;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    background: #1565c0;
+}
+
+/* GENERAL PAGE TITLE */
+.page-title {
+    margin-bottom: 25px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #003b95;
+}
+
+/* FORM CARD */
+.form-card {
+    padding: 30px;
+    width: 70%;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+form label {
+    font-size: 17px;
+    font-weight: 600;
+    color: #003b95;
+}
+
+form input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+/* BUTTON */
+.btn {
+    background: #003b95;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #002f74;
+}
+
+.page {
+    margin-left: 230px;
+    padding: 40px;
+}
+.history-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.history-table th, 
+.history-table td {
+    padding: 12px 20px;
+    text-align: left;
+    font-size: 16px;
+}
+
+.history-table th {
+    background: #e6eefc;
+    font-weight: bold;
+    color: #003f87;
+}
+
+.history-table tr:nth-child(even) {
+    background: #f7f9fc;
+}
+.calendar-controls {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 15px;
+}
+
+.calendar-controls select {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+}
+
+.calendar-day {
+    background: #fff;
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px;
+    min-height: 70px;
+    border: 1px solid #eee;
+    font-weight: bold;
+}
+
+.calendar-day.present {
+    background: #c3f5d1;
+    border-color: #2ecc71;
+}
+
+.day-label {
+    font-weight: bold;
+    text-align: center;
+    padding: 10px 0;
+}
+.contact-card p {
+    font-size: 15px;
+    margin: 8px 0;
+}
+
+.contact-card hr {
+    margin: 20px 0;
+    border: 0;
+    height: 1px;
+    background: #ddd;
+}
+
+.success-msg {
+    margin-top: 15px;
+    padding: 10px;
+    background: #d4f8d4;
+    border-left: 5px solid #27ae60;
+    border-radius: 5px;
+    font-weight: bold;
+    color: #2c7a2c;
+}

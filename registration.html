@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration - SATS</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <h2 class="logo">SATS</h2>
+        <ul>
+            <li><a href="index.html">🏠 Home</a></li>
+            <a href="/registration.html">📝 Registration</a>
+            <li><a href="checkin.html">✔️ Check-in</a></li>
+            <li><a href="history.html">📊 Attendance History</a></li>
+            <li><a href="calendar.html">📅 Calendar</a></li>
+            <li><a href="contact.html">☎️ Contact Us</a></li>
+        </ul>
+    </div>
+
+    <div class="page">
+        <h1 class="page-title">Student Registration</h1>
+
+        <div class="card form-card">
+           <form id="registerForm">
+    <label>Full Name</label>
+    <input id="name" type="text" placeholder="Enter your full name" required>
+
+    <label>Email</label>
+    <input id="email" type="email" placeholder="Enter your email" required>
+
+    <label>Student ID</label>
+    <input id="studentId" type="text" placeholder="Enter student ID" required>
+
+    <label>Faculty / Department</label>
+    <input id="faculty" type="text" placeholder="Enter your faculty" required>
+
+    <button type="submit" class="btn">Register</button>
+</form>
+        </div>
+
+    </div>
+      <script>
+document.getElementById("registerForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const student = {
+        name: document.getElementById("name").value,
+        email: document.getElementById("email").value,
+        id: document.getElementById("studentId").value,
+        faculty: document.getElementById("faculty").value
+    };
+
+    // Save to sessionStorage
+    sessionStorage.setItem("studentData", JSON.stringify(student));
+
+    // Redirect to check-in page
+    window.location.href = "checkin.html";
+});
+</script>
+<script src="js/registration.js"></script>
+
+</body>
+</html>

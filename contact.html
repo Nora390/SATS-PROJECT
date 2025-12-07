@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - SATS</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <h2 class="logo">SATS</h2>
+        <ul>
+            <li><a href="index.html">🏠 Home</a></li>
+            <li><a href="registration.html">📝 Registration</a></li>
+            <li><a href="checkin.html">✔️ Check-in</a></li>
+            <li><a href="history.html">📊 Attendance History</a></li>
+            <li><a href="calendar.html">📅 Calendar</a></li>
+            <li class="active"><a href="contact.html">☎️ Contact Us</a></li>
+        </ul>
+    </div>
+
+    <div class="page">
+        <h1 class="page-title">Contact SATS Support</h1>
+
+        <div class="card contact-card">
+            <h3>Support Information</h3>
+            <p><strong>Email:</strong> support@sats.edu.eg</p>
+            <p><strong>Phone:</strong> +20 100 555 1234</p>
+            <p><strong>Office Location:</strong> New Mansoura University – Building C, Room 204</p>
+
+            <hr>
+
+            <h3>Send us a Message</h3>
+
+            <form id="contactForm">
+                <label>Your Name</label>
+                <input type="text" id="cname" placeholder="Enter your name" required>
+
+                <label>Your Email</label>
+                <input type="email" id="cemail" placeholder="Enter your email" required>
+
+                <label>Your Message</label>
+                <textarea id="cmessage" rows="5" placeholder="Type your message..." required></textarea>
+
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+
+            <p id="contactSuccess" class="success-msg" style="display:none;">
+                ✔ Your message has been sent successfully!
+            </p>
+        </div>
+    </div>
+
+<script src="js/contact.js"></script>
+
+</body>
+</html>
